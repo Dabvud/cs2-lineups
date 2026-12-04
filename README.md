@@ -26,7 +26,7 @@ Mindestens 6 Ziffern, nur Zahlen. Geräte mit dem alten PIN werden beim nächste
 
 ## Supabase ist pausiert
 
-Kostenlose Projekte schlafen nach etwa einer Woche ohne Zugriff ein. Ein GitHub-Job (`.github/workflows/keepalive.yml`) liest deshalb alle 3 Tage einmal die Spots. Falls das Projekt trotzdem pausiert: https://supabase.com/dashboard → Projekt öffnen → **Restore project**.
+Kostenlose Projekte schlafen nach etwa einer Woche ohne Zugriff ein. Ein GitHub-Job (`.github/workflows/keepalive.yml`) liest deshalb jeden Tag einmal die Spots. Falls das Projekt trotzdem pausiert: https://supabase.com/dashboard → Projekt öffnen → **Restore project**.
 
 Achtung: GitHub schaltet geplante Jobs ab, wenn 60 Tage lang nichts im Repo passiert (neue Spots zählen nicht, die liegen in Supabase). Dann unter GitHub → Actions → „Supabase wach halten“ → **Enable workflow** klicken. Solange die App regelmäßig benutzt wird, bleibt Supabase ohnehin wach.
 

@@ -3,7 +3,7 @@ name: Supabase wach halten
 # Kostenlose Supabase-Projekte pausieren nach etwa einer Woche ohne Zugriff.
 on:
   schedule:
-    - cron: "0 6 */3 * *"
+    - cron: "0 6 * * *"
   workflow_dispatch:
 
 permissions:
